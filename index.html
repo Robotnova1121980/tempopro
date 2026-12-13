@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<title>TempoPro – aplicație de pontaj și profit pentru freelanceri</title>
+<meta name="description" content="TempoPro măsoară timpul lucrat pentru fiecare client și îți arată cât câștigi. Aplicație pentru Windows, datele rămân pe calculatorul tău.">
+<meta property="og:title" content="TempoPro – Time &amp; Profit Tracker pentru PFA și freelanceri">
+<meta property="og:description" content="Cronometrezi orele, vezi suma de facturat și ce clienți merită. Fără abonament, datele rămân la tine.">
+<meta property="og:image" content="images/captura-1.jpg">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#"><img src="images/logo.png" alt=""><b>Tempo<span>Pro</span></b></a>
+  <a class="btn" href="#cumpara">Cumpără</a>
+</div></header>
+
+<main>
+<div class="herobg">
+<div class="wrap hero">
+  <div class="sub">Time &amp; Profit Tracker pentru PFA și freelanceri</div>
+  <h1>Știi exact cât câștigi din fiecare client</h1>
+  <p>Cronometrezi orele lucrate, aplicația calculează suma de facturat și îți arată ce clienți merită cu adevărat timpul tău. Fără conturi, fără abonament.</p>
+  <div class="actions">
+    <a class="btn" href="#cumpara">Vezi prețul și cumpără</a>
+    <a class="btn ghost" id="trialBtn" href="proba.html">Încearcă gratuit <span class="trialdays">5</span> zile</a>
+  </div>
+  <div class="note">Aplicație pentru Windows · interfață în limba română</div>
+</div>
+<div class="wrap"><div class="shot"><img src="images/captura-1.jpg" alt="TempoPro – panou general"></div></div>
+</div>
+
+<section><div class="wrap">
+  <h2>Ce poți face cu TempoPro</h2>
+  <div class="grid">
+    <div class="card"><h3>Cronometru cu pauză</h3><p>Pornești sesiunea, o pui pe pauză și o salvezi. Suma de facturat se calculează automat.</p></div>
+    <div class="card"><h3>Clienți și proiecte</h3><p>Ții evidența tarifelor, bugetelor, statusurilor și a linkurilor către folderul sau Trello-ul fiecărui proiect.</p></div>
+    <div class="card"><h3>Rentabilitate pe client</h3><p>Vezi câștigul real pe oră pentru fiecare client și care sunt sub tariful tău minim.</p></div>
+    <div class="card"><h3>Obiectiv lunar și taxe</h3><p>Îți setezi un obiectiv de venit și o rezervă orientativă pentru taxe și costuri.</p></div>
+    <div class="card"><h3>Curs BNR</h3><p>Curs EUR și USD preluat de la BNR, cu mod manual pentru lucru fără internet.</p></div>
+    <div class="card"><h3>Rapoarte și export</h3><p>Rapoarte pe client în HTML sau PDF și export CSV pentru Excel și contabilitate.</p></div>
+    <div class="card"><h3>Istoric cu filtre</h3><p>Toate sesiunile, cu filtre pe perioadă și status, editare și marcare plătit sau neplătit.</p></div>
+    <div class="card"><h3>Backup automat</h3><p>Copie de siguranță automată zilnică, plus backup și restaurare manuală.</p></div>
+    <div class="card"><h3>Datele rămân la tine</h3><p>Totul se stochează local, pe calculatorul tău. Nu există conturi sau abonamente.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Cum arată</h2>
+  <div class="gal">
+    <div class="track" id="track">
+      <div class="slide"><img src="images/captura-1.jpg" alt="TempoPro – panou general"><div class="ph" hidden>Adaugă imaginea images/captura-1.jpg</div></div>
+      <div class="slide"><img src="images/captura-2.jpg" alt="TempoPro – sesiune de lucru" loading="lazy"><div class="ph" hidden>Adaugă imaginea images/captura-2.jpg</div></div>
+      <div class="slide"><img src="images/captura-3.jpg" alt="TempoPro – clienți și proiecte" loading="lazy"><div class="ph" hidden>Adaugă imaginea images/captura-3.jpg</div></div>
+      <div class="slide"><img src="images/captura-4.jpg" alt="TempoPro – istoric și export" loading="lazy"><div class="ph" hidden>Adaugă imaginea images/captura-4.jpg</div></div>
+      <div class="slide"><img src="images/captura-5.jpg" alt="TempoPro – rentabilitate" loading="lazy"><div class="ph" hidden>Adaugă imaginea images/captura-5.jpg</div></div>
+      <div class="slide"><img src="images/captura-6.jpg" alt="TempoPro – despre aplicație" loading="lazy"><div class="ph" hidden>Adaugă imaginea images/captura-6.jpg</div></div>
+    </div>
+    <button class="nav l" id="prev" aria-label="Înapoi">‹</button>
+    <button class="nav r" id="next" aria-label="Înainte">›</button>
+    <div class="dots" id="dots"></div>
+  </div>
+</div></section>
+
+<section id="cumpara"><div class="wrap">
+  <h2>Cumpără TempoPro</h2>
+  <div class="card buy">
+    <div class="price" id="price">98 RON</div>
+    <div style="color:var(--muted)">plată o singură dată</div>
+    <div style="color:var(--muted);font-size:14px" id="vat" hidden></div>
+    <ul>
+      <li>Program de instalare pentru Windows</li>
+      <li>Fără abonament lunar</li>
+      <li>Licență pentru un singur calculator</li>
+      <li>Plată sigură prin Stripe</li>
+      <li>Descărcare imediat după plată</li>
+    </ul>
+    <a class="btn" id="buyBtn" href="#">Plătește cu cardul</a>
+    <div class="alt">Vrei să încerci mai întâi? <a id="trialBtn2" href="proba.html">Descarcă proba gratuită de <span class="trialdays">5</span> zile</a>.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap" style="max-width:760px">
+  <h2>Întrebări frecvente</h2>
+  <details><summary>Pe ce calculatoare merge?</summary><p>Pe Windows. Aplicația se instalează ca orice program și are iconiță pe Desktop.</p></details>
+  <details><summary>Există o perioadă de probă?</summary><p>Da. Poți descărca versiunea de probă, care funcționează <span class="trialdays">5</span> zile. După aceea o înlocuiești cu versiunea completă, pe care o primești după plată. Datele introduse în probă rămân pe calculator.</p></details>
+  <details><summary>Pot folosi aplicația pe mai multe calculatoare?</summary><p>Licența este pentru un singur calculator. La prima pornire aplicația se leagă de calculatorul pe care a fost instalată. Dacă îți schimbi calculatorul sau reinstalezi Windows, scrie-ne și te ajutăm să o reactivezi.</p></details>
+  <details><summary>Am nevoie de internet?</summary><p>Aplicația funcționează fără internet. Conexiunea e folosită doar pentru cursul valutar BNR; îl poți introduce și manual.</p></details>
+  <details><summary>Unde se păstrează datele?</summary><p>Local, pe calculatorul tău. Poți face copii de siguranță oricând din aplicație.</p></details>
+  <details><summary>Cum primesc aplicația după plată?</summary><p>După plată ești redirecționat către o pagină cu butonul de descărcare. Primești și chitanța pe e-mail de la Stripe.</p></details>
+  <details><summary>Windows îmi arată un avertisment la instalare. E normal?</summary><p>Programele noi, care încă nu au reputație, pot declanșa avertismentul SmartScreen. Apasă „Mai multe informații”, apoi „Rulează oricum”.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  © <span id="yr"></span> TempoPro · <a id="mail" href="#"></a><br>
+  Calculele și estimările din aplicație au caracter informativ și nu reprezintă consultanță contabilă sau fiscală.<br>
+  <a href="termeni.html">Termeni și condiții</a> · <a href="confidentialitate.html">Confidențialitate</a>
+  <div class="seller" id="seller" hidden></div>
+</div></footer>
+
+<script src="config.js"></script>
+<script>
+/* galerie */
+var track = document.getElementById("track"), dots = document.getElementById("dots");
+var slides = track.children;
+Array.prototype.forEach.call(slides, function(s){
+  var img = s.querySelector("img");
+  img.onerror = function(){ img.hidden = true; s.querySelector(".ph").hidden = false; };
+  var d = document.createElement("i");
+  d.onclick = function(){ track.scrollTo({left: s.offsetLeft - track.offsetLeft, behavior:"smooth"}); };
+  dots.appendChild(d);
+});
+function mark(){
+  var i = Math.round(track.scrollLeft / (track.clientWidth + 16));
+  Array.prototype.forEach.call(dots.children, function(d, k){ d.classList.toggle("on", k === i); });
+}
+track.addEventListener("scroll", mark); mark();
+document.getElementById("prev").onclick = function(){ track.scrollBy({left: -(track.clientWidth+16), behavior:"smooth"}); };
+document.getElementById("next").onclick = function(){ track.scrollBy({left: track.clientWidth+16, behavior:"smooth"}); };
+</script>
+</body>
+</html>
