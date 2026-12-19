@@ -1,6 +1,6 @@
 /* ====== COMPLETEAZĂ AICI (singurul fișier pe care îl editezi) ====== */
 var CONFIG = {
-  STRIPE_LINK: "https://buy.stripe.com/XXXXXXXX",         // linkul de plată LIVE din Stripe, nu cel de test
+  STRIPE_LINK: "https://buy.stripe.com/test_6oU9ALcGq1u50f9agqc7u00",         // linkul de plată LIVE din Stripe, nu cel de test
   DOWNLOAD_URL: "https://exemplu.ro/dl/TempoPro_Setup.exe", // installerul COMPLET (build full), doar pe pagina de mulțumire
   TRIAL_URL: "https://exemplu.ro/TempoPro_Proba.exe",      // installerul de PROBĂ (build trial), public; folosit doar în proba.html
   PRICE: "98 RON",
